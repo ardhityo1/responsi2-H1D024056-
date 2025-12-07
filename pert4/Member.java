@@ -1,10 +1,21 @@
 class Member extends Customer {
-    // TODO: Tambahkan atribut tambahan
 
-    // TODO: Buat constructor dengan super
+    private int poinReward;
+    private String levelKeanggotaan;
+
+    public Member(String nama, String IdCustomer, int totalBelanja, int poinReward, String levelKeanggotaan) {
+        super(nama, IdCustomer, totalBelanja);
+
+        this.poinReward = poinReward;
+        this.levelKeanggotaan = levelKeanggotaan;
+    }
 
     @Override
-    void tampilkanInfo() {
-        // TODO: panggil super, lalu tampilkan data tambahan
+    public void tampilkanInfo() {
+        System.out.println("Status: Member");
+
+        super.tampilkanInfo();
+
+        System.out.println("Poin Reward: " + poinReward + " | Level: " + levelKeanggotaan);
     }
 }

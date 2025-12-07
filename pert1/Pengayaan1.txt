@@ -7,3 +7,7 @@ Apa yang terjadi jika kita mencoba mengubah nilai suatu konstanta setelah objek 
 Bagaimana cara mendefinisikan konstanta dalam bahasa Java?
 
 Jawaban
+fungsi mengembalikan nilai sedangkan prosedur tidak mengembalikan nilai, konstanta digunakan untuk menjaga integritas
+suatu variable dan membuat variabel itu tidak bisa diubah (bersifat final), jika mencoba maka akan error
+'cannot assign a value to final variable faktorAktivitas' contohnya ada di output laporan pdf
+cara deklarasi menggunakan final 'final double faktorAktivitas = 1.2;'

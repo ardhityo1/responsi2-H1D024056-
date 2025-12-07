@@ -1,0 +1,15 @@
+Pertanyaan Refleksi
+Setelah menyelesaikan kode, jawab pertanyaan berikut:
+
+Apa yang dimaksud dengan constructor overloading dalam pemrograman berorientasi objek?
+Bagaimana cara Java membedakan constructor yang memiliki nama sama namun parameter berbeda?
+Apa perbedaan antara mengakses variabel secara langsung (misalnya: objek.variabel = nilai) dengan menggunakan method setter?
+Jelaskan konsep encapsulation dan bagaimana method dapat membantu melindungi data dalam sebuah class!
+Mengapa constructor tidak memiliki return type, bahkan tidak menggunakan kata kunci void?
+
+Jawaban
+1. Constructor overloading adalah sebuah teknik di mana sebuah class memiliki lebih dari satu constructor dengan nama yang sama, tetapi memiliki jumlah atau tipe parameter yang berbeda. Hal ini memungkinkan kita untuk menginisialisasi objek dengan berbagai cara atau skenario ketersediaan data (seperti pada kasus BarangMusik, di mana kita bisa mencatat barang meskipun datanya belum lengkap).
+2. Java membedakannya melalui Parameter Signature. Saat kita memanggil new BarangMusik(...), Java akan mencocokkan jumlah, tipe data, dan urutan parameter yang kita masukkan dengan definisi constructor yang ada. Jika kita memasukkan 2 parameter string, Java otomatis menjalankan constructor pertama; jika 4 parameter, Java menjalankan yang ketiga.
+3. Mengakses langsung berarti tidak ada filter atau kontrol (siapa saja bisa mengubah data dengan nilai apa saja). Sedangkan menggunakan method (seperti ubahHarga) memberikan kendali kepada programmer. Di dalam method, kita bisa menambahkan logika validasi (misalnya: harga tidak boleh negatif), sehingga data lebih aman dan integritasnya terjaga.
+4. Encapsulation (pengapsulan) adalah konsep untuk membungkus data (variabel) dan perilaku (method) menjadi satu unit tunggal serta membatasi akses langsung dari luar. Method bertindak sebagai "gerbang". Dengan membuat variabel menjadi private (meskipun di tugas ini belum diwajibkan) dan menggunakan method untuk interaksi, kita dapat mencegah data diubah secara tidak sengaja oleh bagian program lain yang tidak berkepentingan.
+5. Constructor tidak memiliki return type karena secara definisinya, constructor berfungsi untuk menginstansiasi atau membentuk objek baru, bukan untuk melakukan komputasi yang mengembalikan nilai. Jika ditambahkan void, Java akan menganggapnya sebagai method biasa dan bukan lagi constructor, sehingga ia tidak akan otomatis dipanggil saat kata kunci new digunakan.

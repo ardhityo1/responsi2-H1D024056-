@@ -8,3 +8,26 @@ Setelah menyelesaikan kode, jawab pertanyaan berikut:
 5. Mengapa kita perlu menggunakan Inheritance? Apa keuntungan utamanya dibandingkan membuat dua class yang terpisah sama sekali (misal class Karyawan dan class Manajer dibuat terpisah tanpa hubungan)?
 
 Jawaban:
+1. extends digunakan untuk mewariskan method kepada kelas lain
+2. overloading membuat beberapa versi method untuk menangani tugas yang berbeda
+   overriding mengubah perilaku method sesuai dengan kebutuhan
+3. super digunakan untuk memanggil constructor dari superclass (Karyawan)
+4.terjadi compile error dengan pesan seperti "nama has private access in Karyawan" atau "gajiPokok has private access in Karyawan".
+  solusinya adalah menggunakan getter/setter seperti :
+  public String getNama() {
+      return nama;
+  }
+
+  public double getGajiPokok() {
+      return gajiPokok;
+  }
+
+  public void setNama(String nama) {
+      this.nama = nama;
+  }
+
+  public void setGajiPokok(double gajiPokok) {
+      this.gajiPokok = gajiPokok;
+  }
+
+5. untuk menghemaat kode dan jika terjadi error gampang ditemukan

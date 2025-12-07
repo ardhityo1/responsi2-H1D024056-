@@ -80,3 +80,4 @@ Kapal eksplorasi siap berangkat!
 Kapal eksplorasi menjelajah sejauh 15 km.
 Melakukan scan pada planet Kepler-442b dengan modul level 4.
 Voyager X | Energi: 70% | Kapasitas: 10 orang
+a

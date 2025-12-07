@@ -1,6 +1,6 @@
-Sebuah toko alat musik bernama NadaKita baru saja melakukan digitalisasi inventaris. Sebagian besar barang masih dicatat manual, sehingga pemilik toko ingin seorang programmer membuat sistem sederhana untuk mendata alat musik yang dijual.
+ Sebuah toko alat musik bernama NadaKita baru saja melakukan digitalisasi inventaris. Sebagian besar barang masih dicatat manual, sehingga pemilik toko ingin seorang programmer membuat sistem sederhana untuk mendata alat musik yang dijual.
 Informasi Barang Musik
-Setiap barang musik di toko memiliki informasi sebagai berikut:
+Setiap barang musik di toko memiliki informasi sebagai berikut:a
 
 Kode unik barang - penanda identitas barang (tipe data teks)
 Nama alat musik - nama produk (tipe data teks)

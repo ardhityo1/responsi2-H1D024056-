@@ -6,3 +6,10 @@ Setelah menyelesaikan kode, jawab pertanyaan berikut:
 3. Apa tujuan penggunaan keyword "implements" pada sebuah class?
 4. Apakah sebuah class dapat mengimplementasikan lebih dari satu interface? Jelaskan dan berikan contoh sederhana.
 5. Jika sebuah class mengimplementasikan interface, apa yang terjadi jika class tersebut tidak mengimplementasikan semua method dari interface tersebut?
+
+Jawaban
+1. Interface seperti PaymentMethod hanya berisi daftar method (kontrak) tanpa isi, misalnya processPayment() dan getBalance(). Ia tidak bisa dibuat objek dan tidak menyimpan data objek secara bebas. Class biasa seperti EWalletPayment justru punya atribut (namaLayanan, saldo, nominalTransaksi) dan isi method, serta bisa dibuat objek dengan new EWalletPayment(...).
+2. Interface tidak punya implementasi method karena tugasnya hanya menentukan “wajib punya method apa saja”, bukan “cara kerjanya bagaimana”. Di kode kita, PaymentMethod hanya mendeklarasikan method, sedangkan logika pengecekan saldo, pengurangan saldo, dan pesan berhasil/gagal semuanya diisi di dalam EWalletPayment.
+3. Keyword implements dipakai untuk menyatakan bahwa sebuah class mematuhi kontrak interface. Saat kita menulis public class EWalletPayment implements PaymentMethod, artinya EWalletPayment wajib mengisi semua method di PaymentMethod, dan objeknya boleh diperlakukan sebagai PaymentMethod, misalnya disimpan di variabel bertipe PaymentMethod.
+4. Satu class boleh mengimplementasikan lebih dari satu interface. Misalnya public class Report implements Printable, Exportable { ... }. Dalam konteks tugasmu, sekarang EWalletPayment hanya mengimplementasikan PaymentMethod, tetapi secara konsep bisa saja nanti implements PaymentMethod, Loggable jika ada interface lain yang ingin diikuti.
+5. Jika sebuah class biasa mengimplementasikan interface tapi tidak meng-override semua method, maka akan muncul error saat kompilasi. Misalnya jika EWalletPayment tidak menuliskan getBalance(), Java akan menolak kode tersebut. Supaya lolos kompilasi, semua method di PaymentMethod harus diimplementasikan seperti yang sudah kita lakukan di EWalletPayment.
